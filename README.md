@@ -15,7 +15,7 @@ It was build by using tools which are available on every NixOS installation medi
 3. Start GParted and if you get warning 'Not all of the space is...', just hit 'Fix' (because the img file is smaller than your usb/ssd device).
 4. Resize second partition with GParted. Open GParted, choose 'Resize' option and extend partition (fat32 version only works on fat32 FS-system).
 5. Now put NixOS iso files to 'ISOs' directory on data partition and reboot.
-6. Note: Release 0.4.0 'ext4'-version works also on ext4/exfat after launching 'Copy FS-driver from ISO' & additional partitions need an 'ISOs' directory.
+6. Note: Release 0.4.0 'ext4'-version works also on ext4/exfat after launching 'Copy FS-driver from ISO'. Additional partitions need an 'ISOs' directory.
 # Screenshots
 <img width="830" height="540" alt="menu_copy-FS-driver2" src="https://github.com/user-attachments/assets/5b18049f-5df0-41fa-ba13-bc948a0dfc05" />
 <img width="830" height="600" alt="grub-emu_NXS-boot-menu3_cut" src="https://github.com/user-attachments/assets/199a0ed4-4305-4c20-a55f-3ca2f04e1426" />
