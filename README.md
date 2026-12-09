@@ -6,7 +6,7 @@ NXS-Boot-Stick is a small tool for booting NixOS (daily) installation media dire
 - Provide boot menu
 - Release 0.4.0 gets a 'ext4' version, with an option for copying ext4 & exfat FS-system drivers from iso (see screenshots)
 - Release 0.4.0 'ext4' version includes 'nanoX.iso' (based on http://tinycorelinux.net/) for copying FS-drivers
-- After driver copy, NixOS-iso files will boot from ext4 & exfat partitions, too. Just add or expand them via gnome-disks or GParted and create 'ISOs' directory...
+- After driver have been copied, NixOS-iso files will boot from ext4 & exfat partitions, too. Just add or expand them via gnome-disks or GParted and create 'ISOs' directory...
 # Usage
 It was build by using tools which are available on every NixOS installation media. I provide an img file for writing to usb/ssd device. I am using 'Gnome-Disk-Utility' for that, there are a lot of tools like Rufus, Ethcher, KDE ISO Image Writer, dd etc. After burning it to your device, you just need to extend second disk partiton with GParted.
 
