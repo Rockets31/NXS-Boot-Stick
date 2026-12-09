@@ -19,5 +19,5 @@ It was build by using tools which are available on every NixOS installation medi
 # Screenshots
 <img width="830" height="540" alt="menu_copy-FS-driver2" src="https://github.com/user-attachments/assets/5b18049f-5df0-41fa-ba13-bc948a0dfc05" />
 <img width="830" height="600" alt="grub-emu_NXS-boot-menu3_cut" src="https://github.com/user-attachments/assets/199a0ed4-4305-4c20-a55f-3ca2f04e1426" />
-<img width="830" height="540" alt="EFI-drivers1" src="https://github.com/user-attachments/assets/5744ace6-b8b7-4646-993b-4f783ca14bda" />
+<img width="830" height="540" alt="EFI-drivers1" src="https://github.com/user-attachments/assets/7f49f77e-4f48-4ac5-8e8d-2b7cd2aa8940" />
 <img width="830" height="600" alt="nixos-boot-menu" src="https://github.com/user-attachments/assets/b46fd84a-8c6d-4dd1-9e2e-98bb26f010ce" />
