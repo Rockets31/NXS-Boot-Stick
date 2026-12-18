@@ -3,6 +3,7 @@ NXS-Boot-Stick is a small tool for booting NixOS (daily) installation media dire
 # Features
 - NixOS graphical & minimal are bootable (uefi-only)
 - Supported ISOs: All NixOS Live Media of 26.05/26.11 series
+- Used bootloader grub-2.12 (Debian-13 'grub-efi-amd64-signed') 
 - Provide boot menu
 - Release 0.4.0 gets a 'ext4' version, with an option for copying ext4 & exfat FS-system drivers from iso (see screenshots)
 - Release 0.4.0 'ext4' version includes 'nanoX.iso' (based on http://tinycorelinux.net/) for copying FS-drivers
